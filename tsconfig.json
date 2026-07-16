@@ -4,9 +4,11 @@
 
     "module": "CommonJS",
 
-    "moduleResolution": "Node",
+    "moduleResolution": "node",
 
-    "rootDir": "./src",
+    
+
+    "rootDir": "./",
 
     "outDir": "./dist",
 
@@ -18,11 +20,14 @@
 
     "skipLibCheck": true,
 
-    "resolveJsonModule": true
+    "resolveJsonModule": true,
+
+    "allowSyntheticDefaultImports": true
   },
 
   "include": [
-    "src/**/*.ts"
+    "src/**/*.ts",
+    "scripts/**/*.ts"
   ],
 
   "exclude": [
